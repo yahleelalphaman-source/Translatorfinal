@@ -1,0 +1,19 @@
+{
+  "name": "translator-discord-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord bot that relays DeepL translations across paired language channels.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.3"
+  }
+}
